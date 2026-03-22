@@ -1,0 +1,149 @@
+.left {
+    float: left;
+    width: 8%;
+    background: linear-gradient(to right, #ff6a00, #ffd800);
+    margin-right: 7px;
+    padding: 5px;
+    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+.right {
+    float: right;
+    width: 8%;
+    background: linear-gradient(to right, #ff6a00, #ffd800);
+    margin-left: 7px;
+    padding: 5px;
+    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+.middle {
+    overflow: hidden;
+    padding-left: 15px;
+    background: linear-gradient(to right, #ff6a00, #ffd800);
+    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    text-align: center;
+}
+.text {
+    background: linear-gradient(to left, #ff6a00, #ffd800);
+    float: right;
+    width: 90%;
+    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    padding: 5px;
+    text-align: justify;
+    margin-bottom: 5px;
+}
+h3 {
+    background-color: #ffeb3b;
+    padding: 2px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 2px;
+    text-align: center;
+}
+ul {
+    padding-left: 20px;
+}
+.base {
+    position: relative;
+    display: inline-block;
+    margin: 10px;
+    overflow: hidden;
+    height: 200px;
+    width: 200px;
+    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+}
+.image {
+    height: 200px;
+    width: 200px;
+    
+}
+.layer {
+    position: absolute;
+    top: 0;
+    transform: translateY(200%);
+    text-align: center;
+    color: white;
+    width: 200px;
+    height: 100px;
+    background-color: rgb(0, 0, 0, 0.4);
+    transition: .3s;
+}
+.base:hover .layer { 
+    transform: translateY(100%);
+}
+.nav {
+    background: linear-gradient(to bottom, #e1e1e1, rgb(208, 208, 208) );
+    border-radius: 4px;
+    height: 50px;
+    padding-top: 0.1px;
+
+    box-shadow: 3px 3px rgb(0,0,0,0.2);
+    margin: 5px;
+}
+
+    .nav .pt { 
+        background: linear-gradient(to bottom, #e3e3e3, rgb(239, 239, 239) );
+        text-decoration: none; 
+        font-size: 20px;
+        text-align: center;
+        display: block; 
+        float: left;
+        border-style: solid;
+        border-width: 0 0.5px 0 0;
+        border-radius: 4px;
+        padding: 13px 35px;
+        margin: 0 1px;
+        color: black;
+        text-transform: uppercase; 
+        font-weight: 700;
+}
+
+    .nav .pt:hover { 
+            background: linear-gradient(to bottom, rgb(204, 204, 204), rgb(145, 145, 145) );
+}
+
+    .nav div {
+        font-size: 20px;
+        text-align: center;
+        display: block;
+        float: left;
+        position: relative;
+    }
+    .nav div .drop { 
+            position: absolute; 
+            display: none;
+            top: 100%;
+            left: 0%;
+}
+
+.drop_item { 
+    text-decoration: none;
+    display: block;
+    background: linear-gradient(to bottom, #e3e3e3, rgb(239, 239, 239) );
+    color: black;
+    border-style: solid;
+    border-width: 0 0.5px 0 0;
+    border-radius: 4px;
+    padding: 13px 35px;
+    position: relative;
+    z-index: 9999;
+}
+
+    .drop_item:hover { 
+        background: linear-gradient(to bottom, rgb(204, 204, 204), rgb(145, 145, 145));
+    }
+
+.nav div:hover div { 
+    display: block;
+}
+.header {
+    background: linear-gradient(to right, #ff6a00, #ffd800);
+    text-align: center;
+    font-size: 100px;
+
+}
